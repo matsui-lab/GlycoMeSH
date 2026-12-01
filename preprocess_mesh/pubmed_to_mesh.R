@@ -109,7 +109,7 @@ if (file.exists(cache_path)) {
   
   mesh_long <- map_dfr(seq_along(batches), function(k) {
     message(sprintf("Batch %d/%d (n=%d)", k, length(batches), length(batches[[k]])))
-    fetch_mesh_for_pmids(batches[[k]], api_key = "2fc25ecff6a27c94ca7e59a9e5a47940a509", email = "kitani.akihiro.b4@s.mail.nagoya-u.ac.jp")
+    fetch_mesh_for_pmids(batches[[k]], api_key = "", email = "")
   })
   
   saveRDS(mesh_long, cache_path)
